@@ -1,0 +1,3 @@
+@model ErrorViewModel
+@{ViewData["Title"]="خطأ";}
+<div class="empty"><h1 class="text-danger">حدث خطأ</h1><p>تعذر إكمال طلبك. تم تسجيل التفاصيل الفنية بشكل آمن، ويمكنك المحاولة مرة أخرى.</p>@if(Model.ShowRequestId){<p><strong>رقم الطلب:</strong> <code>@Model.RequestId</code></p>}<a asp-controller="Home" asp-action="Index" class="btn btn-primary">العودة إلى لوحة التحكم</a></div>

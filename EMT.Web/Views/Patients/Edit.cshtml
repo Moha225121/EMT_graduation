@@ -1,0 +1,3 @@
+@model EMT.Web.ViewModels.PatientVm
+<h1>تعديل البيانات الديموغرافية</h1><div class="alert alert-info">لا يمكن تعديل التاريخ الطبي من هذه الشاشة.</div><form method="post"><input asp-for="PatientId" type="hidden"><input asp-for="PatientCode" type="hidden"><input asp-for="RowVersion" type="hidden"><partial name="_Form" model="Model"/><button class="btn btn-primary mt-3">حفظ البيانات</button></form>
+@section Scripts{<partial name="_ValidationScriptsPartial"/>}
