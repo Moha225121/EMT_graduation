@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EMT.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e9b8d8d441d4ee0c5152bb8b2326ce9eb32d4c52")]
 [assembly: System.Reflection.AssemblyProductAttribute("EMT.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EMT.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
